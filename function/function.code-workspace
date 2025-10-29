@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "function",
+			"path": "."
+		},
+		{
+			"name": "array",
+			"path": "../array"
+		}
+	],
+	"settings": {}
+}
